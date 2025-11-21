@@ -1,0 +1,17 @@
+/* Pastikan body memenuhi tinggi viewport */
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center; /* Horizontal */
+    align-items: center;    /* Vertikal */
+}
+
+/* Styling Widget */
+.widget {
+    text-align: center;
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
